@@ -1,0 +1,5 @@
+{
+  "name": "Stream Subscription Manager",
+  "description": "A modern web application to manage and purchase subscriptions for popular streaming services like Netflix, Disney+, and Prime Video. Users can select the number of screens and manage renewal dates.",
+  "requestFramePermissions": []
+}
